@@ -1,0 +1,53 @@
+{
+  "heroTitle": "Satu kopi, satu perjalanan.",
+  "heroSubtitle": "Pilih daerah di samping, lalu rasakan karakter kopinya sebelum kamu membeli.",
+  "heroBadge": "Jelajah rasa Nusantara",
+  "heroButtonText": "Belanja Kopi",
+  "heroButtonLink": "/store",
+  "navBrandName": "Kopi Kelana",
+  "footerDescription": "Biji kopi pilihan dari tanah Nusantara, disangrai segar dan dikirim ke rumahmu.",
+  "copyrightText": "© Kopi Kelana 2026. Hak cipta dilindungi.",
+  "socialInstagram": "https://instagram.com/kopikelana",
+  "socialFacebook": "https://facebook.com/kopikelana",
+  "socialTwitter": "https://twitter.com/kopikelana",
+  "socialTiktok": "https://tiktok.com/@kopikelana",
+  "contactTitle": "Hubungi Kami",
+  "contactAddress": "Jl. Kopi Nusantara No. 88, Jakarta Selatan",
+  "contactEmail": "halo@kopikelana.id",
+  "contactPhone": "+62 882-9144-8118",
+  "workingHours": "Senin - Jumat: 09:00 - 17:00 WIB",
+  "whatsappNumber": "6288291448118",
+  "whatsappMessage": "Halo Kopi Kelana, saya ingin bertanya tentang produk kopi.",
+  "whatsappEnabled": true,
+  "ribbons": {
+    "flash_sale": {
+      "label": "Flash Sale",
+      "product_ids": [
+        "prod_01M63CR53NWGG2E3X8HAMVCP4S",
+        "prod_01M65QK2GN9TMWF6W9SQBKZAK5"
+      ]
+    },
+    "hot_sale": {
+      "label": "Hot Sale",
+      "product_ids": [
+        "prod_01M9S4HCF7GYA379Q5YKNNSVHA"
+      ]
+    },
+    "top_pick": {
+      "label": "Top Pick",
+      "product_ids": [
+        "prod_01M5EPQXZCBXH5HTTQJNDDA0E6",
+        "prod_01M63CR53NWGG2E3X8HAMVCP4S"
+      ]
+    }
+  },
+  "heroBanners": [
+    {
+      "title": "Satu kopi, satu perjalanan.",
+      "subtitle": "Pilih daerah di samping, lalu rasakan karakter kopinya sebelum kamu membeli.",
+      "image": "",
+      "ctaLabel": "Belanja Kopi",
+      "ctaHref": "/store"
+    }
+  ]
+}

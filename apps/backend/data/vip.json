@@ -1,0 +1,30 @@
+{
+  "members": [
+    {
+      "id": "vip_1797492642275",
+      "external_id": "vip__cus_01M888QZV6761HPTR504W16J92__monthly__1797492642275",
+      "email": "testujicobaaaaa@gmail.com",
+      "name": "Louis Elliot Jourdain",
+      "plan": "monthly",
+      "amount": 150000,
+      "status": "active",
+      "invoiceId": "6b238fa171b2f6e2abaa03f7",
+      "invoiceUrl": "https://checkout-staging.xendit.co/web/6b238fa171b2f6e2abaa03f7",
+      "expiresAt": "2027-01-16",
+      "points": 0,
+      "vouchers": [
+        {
+          "code": "VIPWELCOME25",
+          "title": "Voucher Sambutan VIP",
+          "description": "Potongan Rp 25.000 khusus member VIP.",
+          "discount": 25000,
+          "type": "fixed",
+          "status": "available",
+          "used": false,
+          "expires_at": "2027-01-16T08:05:52.168Z"
+        }
+      ],
+      "benefit": "Potongan ongkir Rp 15.000 + Diskon member 5% + Poin 1,5x"
+    }
+  ]
+}

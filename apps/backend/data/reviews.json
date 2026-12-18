@@ -1,0 +1,22 @@
+[
+  {
+    "id": "rev_1797487905025_a703j",
+    "product_id": "prod_01M9S4HCF7GYA379Q5YKNNSVHA",
+    "order_id": "order_01MA107YQZY0T7EPS7R751WNFG",
+    "customer_id": "guest",
+    "customer_name": "Pelanggan",
+    "rating": 5,
+    "comment": "pengemasan aman dan pengiriman cepat",
+    "created_at": "2026-12-17T06:11:45.025Z"
+  },
+  {
+    "id": "rev_1797483795299_byywu",
+    "product_id": "prod_123",
+    "order_id": null,
+    "customer_id": "guest",
+    "customer_name": "Budi Santoso",
+    "rating": 5,
+    "comment": "Kopi terbaik di Nusantara!",
+    "created_at": "2026-12-17T05:03:15.300Z"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "rr_1796699762391",
+    "order_id": "order_01M97CF6C7GJ2ZCDP8XW637HYD",
+    "display_id": 13,
+    "customer_email": "testujicobaaaaa@gmail.com",
+    "items": [
+      {
+        "id": "ordli_01M97CF6E3VWX9EP8Q246SFJZH",
+        "title": "Kopi Gayo Arabica",
+        "quantity": 2,
+        "variant_title": "500g / Biji",
+        "thumbnail": "http://localhost:9000/static/1792568717997-Kopi%20Arabica%20Robusta%20Gayo%20Premium%20Coffe%20500g%20Bubuk-Biji%20AZA%20Coffee%20Roasted%20Bean.jfif"
+      }
+    ],
+    "reason": "penjual salah kirim produk",
+    "bank_account": "DANA 081234567890",
+    "payment_provider": "pp_xendit_xendit",
+    "is_xendit": true,
+    "type": "retur",
+    "status": "selesai_refund",
+    "created_at": "2026-12-08T03:16:02.393Z",
+    "updated_at": "2026-12-08T06:24:49.920Z",
+    "courier_name": "JNT Express",
+    "tracking_number": "JNT111222333"
+  }
+]

@@ -1,0 +1,457 @@
+[
+  {
+    "id": "email_1796806817268_52ne0",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-09T09:00:17.268Z"
+  },
+  {
+    "id": "email_1796806497718_ftcrz",
+    "to": "testujicobaaaaa@gmail.com",
+    "subject": "nyoba",
+    "body": "hii, coba ke 999999+",
+    "type": "test_email",
+    "status": "sent",
+    "created_at": "2026-12-09T08:54:57.718Z"
+  },
+  {
+    "id": "email_1796806116943_bv6lv",
+    "to": "testujicobaaaaa@gmail.com",
+    "subject": "Uji Kirim Email Kopi Kelana",
+    "body": "Halo, ini adalah pesan uji coba pengiriman email dari Medusa Admin.",
+    "type": "test_email",
+    "status": "sent",
+    "created_at": "2026-12-09T08:48:36.943Z"
+  },
+  {
+    "id": "email_1796805765536_s3bys",
+    "to": "testujicobaaaaa@gmail.com",
+    "subject": "Uji Kirim Email Kopi Kelana",
+    "body": "Halo, ini adalah pesan uji coba pengiriman email dari Medusa Admin.",
+    "type": "test_email",
+    "status": "failed",
+    "error": "queryA EBADNAME https://gmail.com",
+    "created_at": "2026-12-09T08:42:45.537Z"
+  },
+  {
+    "id": "email_1796805485369_98rpo",
+    "to": "testujicobaaaaa@gmail.com",
+    "subject": "Uji Kirim Email Kopi Kelana",
+    "body": "Halo, ini adalah pesan uji coba pengiriman email dari Medusa Admin.",
+    "type": "test_email",
+    "status": "failed",
+    "error": "queryA EBADNAME https://gmail.com",
+    "created_at": "2026-12-09T08:38:05.372Z"
+  },
+  {
+    "id": "email_1796805065037_gpbpe",
+    "to": "testujicobaaaaa@gmail.com",
+    "subject": "Uji Kirim Email Kopi Kelana",
+    "body": "Halo, ini adalah pesan uji coba pengiriman email dari Medusa Admin.",
+    "type": "test_email",
+    "status": "failed",
+    "error": "queryA EBADNAME https://gmail.com",
+    "created_at": "2026-12-09T08:31:05.044Z"
+  },
+  {
+    "id": "email_1796803322675_3gt0y",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "failed",
+    "error": "queryA EBADNAME https://gmail.com",
+    "created_at": "2026-12-09T08:02:02.676Z"
+  },
+  {
+    "id": "email_1796802706343_p8md8",
+    "to": "testujicobaaaaa@gmail.com",
+    "subject": "Uji Kirim Email Kopi Kelana",
+    "body": "Halo, ini adalah pesan uji coba pengiriman email dari Medusa Admin.",
+    "type": "test_email",
+    "status": "failed",
+    "error": "queryA EBADNAME https://gmail.com",
+    "created_at": "2026-12-09T07:51:46.344Z"
+  },
+  {
+    "id": "email_1796800939948_a31mk",
+    "to": "testujicobaaaaa@gmail.com",
+    "subject": "Uji Kirim Email Kopi Kelana",
+    "body": "Halo, ini adalah pesan uji coba pengiriman email dari Medusa Admin.",
+    "type": "test_email",
+    "status": "sent",
+    "created_at": "2026-12-09T07:22:19.951Z"
+  },
+  {
+    "id": "email_1796799629968_4ytb7",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-09T07:00:29.968Z"
+  },
+  {
+    "id": "email_1796799629852_6b4o0",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-09T07:00:29.852Z"
+  },
+  {
+    "id": "email_1796788802664_appcv",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-09T04:00:02.664Z"
+  },
+  {
+    "id": "email_1796788802594_59r8c",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-09T04:00:02.594Z"
+  },
+  {
+    "id": "email_1796785205588_ykyy5",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-09T03:00:05.588Z"
+  },
+  {
+    "id": "email_1796785205497_s64fr",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-09T03:00:05.497Z"
+  },
+  {
+    "id": "email_1796781602496_s6bfd",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-09T02:00:02.496Z"
+  },
+  {
+    "id": "email_1796781602400_j4ymm",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-09T02:00:02.400Z"
+  },
+  {
+    "id": "email_1796720400744_ywqdb",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T09:00:00.744Z"
+  },
+  {
+    "id": "email_1796720400724_y41id",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T09:00:00.725Z"
+  },
+  {
+    "id": "email_1796718640244_tppnf",
+    "to": "testujicobaaaaa@gmail.com",
+    "subject": "Uji Kirim Email Kopi Kelana",
+    "body": "Halo, ini adalah pesan uji coba pengiriman email dari Medusa Admin.",
+    "type": "test_email",
+    "status": "sent",
+    "created_at": "2026-12-08T08:30:40.244Z"
+  },
+  {
+    "id": "email_1796716829066_ejocs",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T08:00:29.066Z"
+  },
+  {
+    "id": "email_1796716828977_fzyfm",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T08:00:28.977Z"
+  },
+  {
+    "id": "email_1796713206635_itk5j",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T07:00:06.635Z"
+  },
+  {
+    "id": "email_1796713206517_v9d4c",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T07:00:06.517Z"
+  },
+  {
+    "id": "email_1796709608190_h72nz",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T06:00:08.190Z"
+  },
+  {
+    "id": "email_1796709608079_is00i",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T06:00:08.079Z"
+  },
+  {
+    "id": "email_1796706001884_kctg7",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T05:00:01.884Z"
+  },
+  {
+    "id": "email_1796706001841_klkiz",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T05:00:01.841Z"
+  },
+  {
+    "id": "email_1796702400533_77dmz",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T04:00:00.533Z"
+  },
+  {
+    "id": "email_1796702400521_odrp9",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T04:00:00.521Z"
+  },
+  {
+    "id": "email_1796698888694_1wghd",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T03:01:28.694Z"
+  },
+  {
+    "id": "email_1796698888473_1c6s4",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T03:01:28.473Z"
+  },
+  {
+    "id": "email_1796695201760_3vwt3",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T02:00:01.760Z"
+  },
+  {
+    "id": "email_1796695201691_oktkg",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-08T02:00:01.691Z"
+  },
+  {
+    "id": "email_1796634001088_vclh0",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T09:00:01.088Z"
+  },
+  {
+    "id": "email_1796634001052_5zmcr",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T09:00:01.052Z"
+  },
+  {
+    "id": "email_1796626800894_265x9",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T07:00:00.894Z"
+  },
+  {
+    "id": "email_1796626800861_ce6it",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T07:00:00.861Z"
+  },
+  {
+    "id": "email_1796624082761_9onmw",
+    "to": "customer@example.com",
+    "subject": "Pembayaran Diterima - Kopi Kelana",
+    "body": "Pembayaran untuk transaksi pay_01M97CF9PNSW9K6HWNJENZKC8F telah berhasil dikonfirmasi dan diterima.",
+    "type": "payment_captured",
+    "status": "sent",
+    "created_at": "2026-12-07T06:14:42.761Z"
+  },
+  {
+    "id": "email_1796623204509_vj3oi",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T06:00:04.509Z"
+  },
+  {
+    "id": "email_1796623204393_k5vcd",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T06:00:04.393Z"
+  },
+  {
+    "id": "email_1796619600791_wxx3w",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T05:00:00.791Z"
+  },
+  {
+    "id": "email_1796619600770_10of2",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T05:00:00.770Z"
+  },
+  {
+    "id": "email_1796618037479_1ds0q",
+    "to": "customer@example.com",
+    "subject": "Konfirmasi Pesanan Kopi Kelana #637HYD",
+    "body": "Terima kasih telah memesan di Kopi Kelana! Pesanan #order_01M97CF6C7GJ2ZCDP8XW637HYD kamu sedang diproses.",
+    "type": "order_placed",
+    "status": "sent",
+    "created_at": "2026-12-07T04:33:57.479Z"
+  },
+  {
+    "id": "email_1796616002767_bibb7",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T04:00:02.767Z"
+  },
+  {
+    "id": "email_1796616002713_2hw9b",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T04:00:02.713Z"
+  },
+  {
+    "id": "email_1796612400902_5prjp",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T03:00:00.902Z"
+  },
+  {
+    "id": "email_1796612400881_doc5z",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T03:00:00.881Z"
+  },
+  {
+    "id": "email_1796608808958_8wu0g",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 105000.00000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T02:00:08.958Z"
+  },
+  {
+    "id": "email_1796608808798_ptj2m",
+    "to": "krating@gmail.com",
+    "subject": "Pengingat: Keranjang belanja Kopi Kelana kamu belum di-checkout",
+    "body": "Halo, kami melihat ada item menarik di keranjang belanja Kopi Kelana kamu (Total: 10.580000000000000000). Selesaikan pesananmu sekarang sebelum kehabisan!",
+    "type": "abandoned_cart",
+    "status": "sent",
+    "created_at": "2026-12-07T02:00:08.798Z"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "BC-1797477188629",
+    "subject": "BIG PROMO AKHIR TAHUN",
+    "segment": "all",
+    "recipients_count": 9,
+    "sent_at": "2026-12-17T03:13:08.629Z",
+    "status": "SENT_SMTP"
+  },
+  {
+    "id": "BC-1797392305227",
+    "subject": "Promo Akhir pekan",
+    "segment": "all",
+    "recipients_count": 9,
+    "sent_at": "2026-12-16T03:38:25.230Z",
+    "status": "SENT_SMTP"
+  }
+]
