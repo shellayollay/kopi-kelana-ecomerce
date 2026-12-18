@@ -1,158 +1,80 @@
-<p align="center">
-  <a href="https://www.medusajs.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/59018053/229103275-b5e482bb-4601-46e6-8142-244f531cebdb.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/59018053/229103726-e5b529a3-9b3f-4970-8a1f-c6af37f087bf.svg">
-    <img alt="Medusa logo" src="https://user-images.githubusercontent.com/59018053/229103726-e5b529a3-9b3f-4970-8a1f-c6af37f087bf.svg">
-    </picture>
-  </a>
-</p>
-<h1 align="center">
-  Medusa DTC Starter
-</h1>
+Kopi Kelana — Headless E-Commerce Platform
 
-<h4 align="center">
-  <a href="https://docs.medusajs.com">Documentation</a> |
-  <a href="https://www.medusajs.com">Website</a>
-</h4>
+Kopi Kelana adalah prototipe sistem single-brand headless e-commerce untuk penjualan biji kopi dan produk kopi lokal berbasis MedusaJS v2, Next.js 14, dan PostgreSQL. Proyek ini dikembangkan sebagai bagian dari program Magang Kerja Industri (MKI) di PT 3PM Solution Malang.
 
-<p align="center">
-  Building blocks for digital commerce
-</p>
-<p align="center">
-  <a href="https://github.com/medusajs/medusa/blob/develop/LICENSE">
-    <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="Medusa is released under the MIT license." />
-  </a>
-  <a href="https://circleci.com/gh/medusajs/medusa">
-    <img src="https://circleci.com/gh/medusajs/medusa.svg?style=shield" alt="Current CircleCI build status." />
-  </a>
-  <a href="https://github.com/medusajs/medusa/blob/develop/CONTRIBUTING.md">
-    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat" alt="PRs welcome!" />
-  </a>
-    <a href="https://www.producthunt.com/posts/medusa"><img src="https://img.shields.io/badge/Product%20Hunt-%231%20Product%20of%20the%20Day-%23DA552E" alt="Product Hunt"></a>
-  <a href="https://discord.gg/xpCwq3Kfn8">
-    <img src="https://img.shields.io/badge/chat-on%20discord-7289DA.svg" alt="Discord Chat" />
-  </a>
-  <a href="https://twitter.com/intent/follow?screen_name=medusajs">
-    <img src="https://img.shields.io/twitter/follow/medusajs.svg?label=Follow%20@medusajs" alt="Follow @medusajs" />
-  </a>
-</p>
+Fitur Utama Sistem
 
-# Medusa DTC Starter
 
-A production-ready monorepo starter for direct-to-consumer ecommerce stores powered by Medusa and Next.js. Includes a fully featured storefront with product browsing, cart, checkout, customer accounts, and order management.
+1. Storefront (Sisi Pelanggan)
 
-## Features
+• Katalog & Detail Produk Dinamis: Pemilihan varian ukuran/berat kemasan, harga dalam IDR, informasi ketersediaan stok, serta ulasan dan rating pembeli.
+• Konten CMS & Promosi: Hero banner dinamis, produk unggulan (Hot Sale & Top Pick), serta Flash Sale dengan hitung mundur (countdown) dan harga diskon otomatis.
+• Autentikasi Ganda: Login & registrasi manual (email/kata sandi) serta Single Sign-On (Google OAuth).
+• Pengiriman & Multi-Alamat: Manajemen banyak alamat pengiriman dan kalkulasi ongkos kirim otomatis melalui integrasi API RajaOngkir.
+• Pembayaran Terintegrasi: Pembayaran checkout dan aktivasi paket VIP menggunakan Xendit Sandbox (QRIS, Virtual Account, E-Wallet) dengan pembaruan status otomatis.
+• VIP Membership, Poin & Voucher Wallet: Paket langganan VIP (Bulanan & Tahunan) dengan diskon khusus member, subsidi ongkir, pengganda poin loyalitas (1,5x / 2x), penukaran poin menjadi voucher diskon, serta dompet voucher (/account/vouchers).
+• Pelacakan Pesanan, Retur & Ulasan: Halaman detail pesanan 3 tahap status (Belum Lunas → Diproses/Dikirim → Diterima/Selesai), pengajuan retur/komplain, serta pemberian ulasan produk per item pesanan.
+• Hubungi Kami: Informasi kontak dinamis dari CMS beserta tombol konsultasi langsung ke WhatsApp.
 
-- All of [Medusa's commerce features](https://docs.medusajs.com/resources/commerce-modules)
-- Multi-region support with automatic country detection
-- Product catalog with variant selection
-- Cart with promotion codes
-- Multi-step checkout with shipping and payment
-- Customer accounts with order history and address management
-- Order transfer between accounts
+2. Admin Dashboard (Sisi Pengelola)
 
-## Getting Started
+• Manajemen Produk & Inventaris: Pengelolaan data produk kopi, varian kemasan, harga IDR, dan stok gudang.
+• CMS & Konten Storefront: Pengaturan teks Hero Banner, label produk (Hot Sale / Top Pick), tautan media sosial, kontak, dan nomor WhatsApp tanpa mengubah kode.
+• Manajemen Flash Sale & VIP: Pengaturan periode promo Flash Sale, diskon produk, serta pemantauan anggota VIP Membership.
+• Broadcast Promo & Email Logs: Pengiriman email promo massal ke segmen pelanggan serta pencatatan riwayat notifikasi email otomatis (order, pembayaran, pengiriman, retur, abandoned cart).
+• Otomatisasi Tugas Terjadwal (Scheduled Jobs): Pembatalan otomatis pesanan pending yang melewati batas waktu pembayaran beserta pengembalian stok.
+• Reports & Analytics: Laporan ringkasan penjualan, pendapatan, status pesanan, inventaris stok, filter rentang tanggal, serta fitur ekspor data ke CSV.
 
-### Deploy with Medusa Cloud
+Arsitektur & Teknologi
 
-The fastest way to get started is deploying with [Medusa Cloud](https://cloud.medusajs.com):
+• Backend Engine: MedusaJS v2 (Node.js, TypeScript)
+• Storefront Frontend: Next.js 14 (App Router, Tailwind CSS)
+• Database: PostgreSQL
+• Payment Gateway: Xendit API (Sandbox Mode)
+• Shipping API: RajaOngkir API
+• Authentication: Medusa Auth & Google OAuth 2.0
 
-1. [Create a Medusa Cloud account](https://cloud.medusajs.com)
-2. Deploy this starter directly from your dashboard
+Cara Menjalankan Proyek Secara Lokal
 
-### Local Installation
 
-> **Prerequisites:
->
-> - [Node.js](https://nodejs.org/) v20+
-> - [PostgreSQL](https://www.postgresql.org/) v15+
-> - [pnpm](https://pnpm.io/) v10+
+Prasyarat
 
-1. Clone the repository and install dependencies:
+• Node.js v20 atau lebih baru
+• PostgreSQL v15 atau lebih baru
+• npm / pnpm
 
-```bash
-git clone https://github.com/medusajs/dtc-starter.git
-cd dtc-starter
-pnpm install
-```
+1. Clone Repository & Instal Dependensi
 
-2. Set up environment variables for the backend:
+bash
+git clone https://github.com/shellayollay/kopi-kelana-ecomerce.git
+cd kopi-kelana-ecomerce
+npm install
+Gunakan kode dengan hati-hati.
 
-```bash
-cp apps/backend/.env.template apps/backend/.env
-```
+2. Konfigurasi Environment Variables
 
-3. Set the database URL in `apps/backend.env`:
+Salin file .env dan .env.local (dari arsip konfigurasi terpisah) ke masing-masing direktori berikut:
+• apps/backend/.env
+• apps/storefront/.env.local
 
-```bash
-# Replace with actual database URL, make sure the database exists.
-DATABASE_URL=postgres://postgres:@localhost:5432/medusa-dtc-starter
-```
+3. Setup Database & Akun Admin
 
-4. Run migrations:
-
-```bash
+bash
 cd apps/backend
-pnpm medusa db:migrate
-```
+npx medusa db:migrate
+npx medusa user -e admin@kopikelana.com -p supersecret
+Gunakan kode dengan hati-hati.
 
-5. Add admin user:
+4. Jalankan Server Backend & Storefront
 
-```bash
-cd apps/backend
-pnpm medusa user -e admin@test.com -p supersecret
-```
-
-6. Start Medusa backend:
-
-```bash
-cd apps/backend
-pnpm dev
-```
-
-7. Open the admin dashboard at `localhost:9000/app` and log in. Retrieve your publishable API key at Settings > Publishable API key.
-
-8. Set up environment variables for the storefront:
-
-```bash
-cp apps/storefront/.env.template apps/storefront/.env.local
-```
-
-9. Update `apps/storefront/.env.local` with your Medusa publishable API key:
-
-```bash
-NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY=pk_6c3...
-```
-
-10.  Start storefront:
-
-```bash
-cd apps/storefront
-pnpm dev
-```
-
-The storefront runs on `http://localhost:8000`.
-
-You can slo run the following command from the root to start both backend and storefront:
-
-```bash
-pnpm dev
-```
-
-## Configuration
-
-The storefront is configured via environment variables in `apps/storefront/.env.local`:
-
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY` | Publishable API key from your Medusa backend | — |
-| `NEXT_PUBLIC_MEDUSA_BACKEND_URL` | URL of your Medusa backend | `http://localhost:9000` |
-| `NEXT_PUBLIC_DEFAULT_REGION` | Default region country code | `dk` |
-| `NEXT_PUBLIC_BASE_URL` | Base URL of the storefront | `https://localhost:8000` |
-| `NEXT_PUBLIC_STRIPE_KEY` | Stripe publishable key (optional) | — |
-
-## Resources
-
-- [Medusa Documentation](https://docs.medusajs.com)
-- [Medusa Cloud](https://cloud.medusajs.com)
+Buka dua terminal terpisah dari direktori utama proyek:
+Terminal 1 (Backend & Admin Dashboard — Port 9000):
+bash
+npm run dev -w @dtc/backend
+Gunakan kode dengan hati-hati.
+Terminal 2 (Storefront — Port 8000):
+bash
+npm run dev -w @dtc/storefront
+Gunakan kode dengan hati-hati.
+• URL Storefront: http://localhost:8000
+• URL Admin Dashboard: http://localhost:9000/app
